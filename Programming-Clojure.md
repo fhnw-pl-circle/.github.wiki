@@ -5,6 +5,9 @@ This page collects notes from the pl-circle reading group in spring semester 202
 - "Simple Made Easy" - Rich Hickey (2011): https://www.youtube.com/watch?v=LKtk3HCgTa8 [01:01:38]
 - Revenge of the Nerds - Paul Graham: https://www.paulgraham.com/icad.html
 
+# Random Stuff:
+- https://blog.sturdystatistics.com/posts/type_hint/
+
 
 
 
